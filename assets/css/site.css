@@ -144,30 +144,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   transform: translateY(-50%) scaleY(1);
 }
 
-.sidebar-ecosystem {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: auto;
-  padding: 12px 13px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 12.5px;
-  font-weight: 600;
-  transition: color .18s ease, background .18s ease;
-}
-
-.sidebar-ecosystem:hover {
-  color: var(--accent);
-  background: var(--soft);
-}
-
 .sidebar-bottom {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 0;
+  margin-top: auto;
   padding: 12px 0 9px;
   gap: 8px;
   border-top: 1px solid var(--line);
@@ -1712,19 +1693,22 @@ proportions; no composition, mask, crop or duplicate seal. */
   font-weight: 600;
 }
 
+.language-toggle:hover {
+  color: var(--muted);
+}
+
 .language-toggle [lang] {
-  color: var(--text);
+  color: var(--muted);
 }
 
 html:lang(en) .language-toggle [lang=en],
 html:lang(zh-Hant) .language-toggle [lang=zh-Hant],
 html:lang(zh-CN) .language-toggle [lang=zh-CN] {
-  text-decoration: underline;
-  text-underline-offset: .22em;
+  color: var(--accent);
 }
 
 .language-toggle + #theme-toggle {
-  width: 108px;
+  width: 107px;
 }
 
 .campus-banner {
